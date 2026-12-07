@@ -1437,7 +1437,7 @@ async function abrirFormularioPresencial(idEdicao = null) {
     const dadosLinhas=new Map();
     let produtoEmEdicaoId=null;
     let paginaProdutosPresencial=1;
-    const produtosPorPaginaPresencial=5;
+    const produtosPorPaginaPresencial=20;
     document.getElementById("pres-titulo").value=dadosEdicao?.titulo||"";
     document.getElementById("pres-data").value=dadosEdicao?.data||new Date().toLocaleDateString('en-CA');
     document.getElementById("abrir-produto-rapido-pres").onclick=()=>{const f=document.getElementById("produto-rapido-pres");f.hidden=!f.hidden;};
